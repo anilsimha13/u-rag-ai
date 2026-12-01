@@ -3,11 +3,15 @@
 ## Table of Contents
 
 1. [Introduction to RAG](#introduction-to-rag)
-   1a. [RAG - Basics](#rag---basics)
-   1b. [Some Examples and Advantages of RAG](#some-examples-and-advantages-of-rag)
-   1c. [Business usecases impact with RAG](#business-usecases-impact-with-rag)
-   1d. [Prompt Engineering vs Fine-tuning vs RAG](#prompt-engineering-vs-fine-tuning-vs-rag)
+   - [1.1 RAG - Basics](#rag---basics)
+   - [1.2 Some Examples and Advantages of RAG](#some-examples-and-advantages-of-rag)
+   - [1.3 Business usecases impact with RAG](#business-usecases-impact-with-rag)
+   - [1.4 Prompt Engineering vs Fine-tuning vs RAG](#prompt-engineering-vs-fine-tuning-vs-rag)
 2. [Core Components of RAG](#core-components-of-rag)
+   - [2.1 Data Ingestion and Preprocessing](#data-ingestion-and-preprocessing)
+   - [2.2 Query Processing and Output Generation Phase](#query-processing-and-output-generation-phase)
+3. [Data Ingestion and Parsing Techniques](#data-ingestion-and-parsing-techniques)
+   - [3.1 Project Structure and Environment Set up with UV package](#project-structure-and-environment-set-up-with-uv-package)
 
 ### Introduction to RAG
 
@@ -82,10 +86,12 @@
   # macOS / Linux
   source .venv/bin/activate
   ```
-  > **Windows note:** If PowerShell reports *"running scripts is disabled on this system"*, allow scripts for the current terminal session only, then activate again:
+  > **Windows note:** If PowerShell reports _"running scripts is disabled on this system"_, allow scripts for the current terminal session only, then activate again:
+  >
   > ```powershell
   > Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
   > ```
+  >
   > Alternatively, skip activation and run commands through uv (for example, `uv run python main.py`), or use `.venv\Scripts\activate.bat` from Command Prompt.
 - Deactivate the virtual environment when done:
   ```bash
