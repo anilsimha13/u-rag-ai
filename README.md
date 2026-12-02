@@ -97,3 +97,31 @@
   ```bash
   deactivate
   ```
+
+#### Document Structure in LangChain
+
+- **Document**: The fundamental unit in LangChain representing a piece of text along with its associated metadata.
+- **Page Content**: The main textual content of the document.
+- **Metadata**: A dictionary containing additional information about the document, such as source, author, date, keywords, and category.
+- **Example**:
+
+  ```python
+  from langchain_core.documents import Document
+
+  doc = Document(
+      page_content="This is a simple document.",
+      metadata={
+          "source": "example.txt",
+          "author": "John Doe",
+          "date": "2024-06-05",
+          "keywords": ["example", "document"],
+          "category": "example"
+      }
+  )
+  print(f"Content:{doc.page_content}")
+  print(f"Metadata:{doc.metadata}")
+
+  print(type(doc)) # <class 'langchain_core.documents.Document'>
+  ```
+
+  #### Ingesting and Parsing text Data using Document Loaders

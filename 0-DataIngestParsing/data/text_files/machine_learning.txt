@@ -1,0 +1,25 @@
+
+
+# Introduction to Machine Learning
+
+Machine learning is a subset of artificial intelligence (AI) that focuses on building systems that can learn from and make decisions based on data. It involves training algorithms on data to recognize patterns and make predictions or decisions without being explicitly programmed for specific tasks.
+
+---
+
+## 1. Getting Started with Machine Learning
+
+### Install Required Libraries
+You can install popular machine learning libraries using pip:
+```bash
+pip install numpy pandas scikit-learn
+```
+
+### Verify Installation
+Open a Python interpreter and try importing the libraries:
+```python
+import numpy as np
+import pandas as pd
+import sklearn
+```
+You should not see any errors if the installation was successful.
+

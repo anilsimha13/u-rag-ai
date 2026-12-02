@@ -1,0 +1,20 @@
+
+
+# Introduction to Python
+
+Python is a high-level, general-purpose programming language known for its clean, readable syntax. It's used for web development, data analysis, automation, machine learning, scripting, and much more. Its design philosophy emphasizes readability, so Python code often looks close to plain English.
+
+---
+
+## 1. Getting Started
+
+### Install Python
+Download the latest version from [python.org](https://www.python.org/downloads/). On macOS and most Linux distributions, Python 3 may already be installed.
+
+### Verify Installation
+Open a terminal or command prompt and run:
+```bash
+python --version
+```
+You should see the installed Python version.
+
